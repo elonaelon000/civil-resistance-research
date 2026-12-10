@@ -1,6 +1,6 @@
 # Pilot case dataset — codebook
 
-**File:** `cases.csv` | **Original cutoff:** 2026-10-18; Albania review: 2026-10-20 | **Rows:** 12 | **Unit of analysis:** one *selected protest campaign/wave*.
+**File:** `cases.csv` | **Original cutoff:** 2026-10-18; ALB-2026 reviews: 2026-10-20 and 2026-11-03 | **Rows:** 12 | **Unit of analysis:** one *selected protest campaign/wave*.
 
 These are manually coded qualitative observations intended for research practice and case-comparison design. They are **not** NAVCO data and should never be used to estimate worldwide campaign success rates or train a predictive model.
 
@@ -51,3 +51,7 @@ These outcome codes prioritize a salient change. Some cases contain **multiple s
 ALB-2026 changed from `mixed_or_armed` to `uncertain`; ongoing/unresolved remains unchanged. Violent episodes are documented, but event-level evidence cannot establish campaign-wide predominance. A narrower October wave could warrant a different provisional code after explicit boundary review. State repression is never evidence of protesters' methods. Other style codes were not revalidated by this targeted review.
 
 See the [dated evidence ledger and 2018–2026 comparison](../docs/ALBANIA_REVIEW_2026-10-20.md). The original cutoff still applies to unrevised cases.
+
+## Targeted evidence update — 3 November 2026
+
+The [3 November evidence review](../docs/ALBANIA_UPDATE_2026-11-03.md) supersedes the October snapshot for `ALB-2026`. Its existing `ongoing`, `uncertain`, `mixed`, and `unresolved` codes are unchanged; only the dated evidence and associated text/source references were updated. The review does not establish a final campaign outcome or revalidate the remaining cases. Interpret the dataset and the website as dated snapshots, not live monitoring.
